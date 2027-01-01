@@ -1,6 +1,6 @@
-# p6m7g8-actions/p6-gh-release
+# p6m7g8-actions/p6-gh-release-cut
 
-- [p6m7g8-actions/p6-gh-release](#p6m7g8-actionsp6-gh-release)
+- [p6m7g8-actions/p6-gh-release-cut](#p6m7g8-actionsp6-gh-release-cut)
   - [Usage](#usage)
   - [Inputs](#inputs)
   - [Version bumping](#version-bumping)
