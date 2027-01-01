@@ -4,8 +4,9 @@ author: "Philip M. Gollucci"
 
 inputs:
   gh_token:
-    description: "GitHub token for authentication"
-    required: true
+    description: "GitHub token for authentication. Falls back to github.token when empty"
+    required: false
+    default: ""
 
 runs:
   using: "composite"
@@ -85,7 +86,7 @@ runs:
       if: steps.bump.outputs.bump == 'true'
       shell: bash
       env:
-        GITHUB_TOKEN: ${{ inputs.gh_token }}
+        GITHUB_TOKEN: ${{ inputs.gh_token || github.token }}
         GITHUB_REPOSITORY: ${{ github.repository }}
         GITHUB_REF: ${{ github.ref }}
       run: |
