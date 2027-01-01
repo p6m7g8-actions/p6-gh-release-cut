@@ -18,7 +18,11 @@
 
 | Name | Required | Description |
 | --- | --- | --- |
-| `gh_token` | yes | Token used to create the GitHub release |
+| `gh_token` | no | Token used to create the GitHub release. When empty, `github.token` is used |
+
+User owned repositories receive no org secrets, so they pass an empty `gh_token`
+and use the `github.token` fallback. The calling job must grant
+`permissions: contents: write` so that token can create the tag and release.
 
 ## Version bumping
 
